@@ -1,16 +1,11 @@
 > **Learn to Basic Testing Foundry**
 
-Tinggal **copy–paste** ke file `README.md`.
 
----
-
-````md
 # 🧪 Learn to Basic Testing with Foundry
 
 Repository ini berisi **panduan dasar instalasi Foundry dan contoh testing smart contract Solidity** menggunakan Foundry (Forge).  
 Cocok untuk **pemula**, **auditor**, dan **Web3 developer**.
 
----
 
 ## 🚀 Apa itu Foundry?
 
