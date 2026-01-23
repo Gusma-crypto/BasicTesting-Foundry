@@ -177,20 +177,6 @@ assertEq(...)
 expectRevert(...)
 ```
 
----
-
-## 🦈 GitHub Achievement: Pull Shark
-
-Repo ini juga bisa digunakan untuk latihan:
-
-* Buat branch
-* Commit perubahan
-* Buat Pull Request
-* Merge PR
-
-➡️ **2 PR merged = Pull Shark achievement**
-
----
 
 ## 📚 Referensi
 
@@ -218,14 +204,4 @@ git push origin feature/nama-fitur
 **Gusma Crypto**
 Web3 | Smart Contract | Foundry | Audit
 
-```
-
----
-
-Kalau mau, aku bisa:
-- 🔧 Sesuaikan README dengan **repo kamu persis**
-- 🧪 Tambahin **advanced testing (fuzz, invariant)**
-- 🦈 Susun README sekalian biar **PR kamu ke-2 auto siap**
-
-Tinggal bilang 😄
 ```
